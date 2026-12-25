@@ -988,6 +988,25 @@
         "button-video": "Відео"
       }
     },
+    "retroblur": {
+      "description": "Тема Retroblur (6 схем) + Loopy Loop, Чорний список, Букмарки та Boost",
+      "menu": {
+        "auto-like-boost": "Авто-лайк при додаванні в Boost",
+        "background": {
+          "label": "Режим фону",
+          "submenu": {
+            "acrylic": "Прозорий / Windows Acrylic",
+            "custom": "Власні шпалери",
+            "wallpaper": "Шпалери теми"
+          }
+        },
+        "boost-auto-mix": "Авто-підмішування Boost-треків",
+        "scheme": {
+          "label": "Колірна схема"
+        }
+      },
+      "name": "Retroblur + Spicetify Pack"
+    },
     "visualizer": {
       "description": "Додати візуалізацію до плеєра",
       "menu": {

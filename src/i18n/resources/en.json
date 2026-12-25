@@ -991,6 +991,25 @@
         "button-video": "Video"
       }
     },
+    "retroblur": {
+      "description": "Retroblur glassmorphism theme (6 schemes) + Loopy Loop, Blacklist, Bookmarks & Boost",
+      "menu": {
+        "auto-like-boost": "Auto-like on Boost",
+        "background": {
+          "label": "Background Mode",
+          "submenu": {
+            "acrylic": "Windows Acrylic / Transparent",
+            "custom": "Custom Wallpaper",
+            "wallpaper": "Theme Wallpaper"
+          }
+        },
+        "boost-auto-mix": "Auto-mix Boost tracks",
+        "scheme": {
+          "label": "Color Scheme"
+        }
+      },
+      "name": "Retroblur + Spicetify Pack"
+    },
     "visualizer": {
       "description": "Adds a visualizer to the player",
       "menu": {

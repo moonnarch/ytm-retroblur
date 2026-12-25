@@ -1,5 +1,29 @@
 <div align="center">
 
+# :pear: Pear Desktop — Retroblur + Spicetify Pack Fork
+
+> Custom fork of **[pear-devs/pear-desktop](https://github.com/pear-devs/pear-desktop)** (originally by [th-ch](https://github.com/th-ch)) with a built-in **Retroblur** glassmorphism theme port and Spicetify-inspired player extensions.
+
+</div>
+
+## ✨ What's Added in This Fork (`retroblur` plugin)
+
+- **Retroblur Glassmorphism Theme** — ported from [Motschen/Retroblur](https://github.com/Motschen/Retroblur) with all **6 official color schemes** (`Dream`, `Water`, `Lush`, `Sun`, `Sunset`, `Mercy`), themed wallpapers, custom wallpaper upload, and transparent/Acrylic mode.
+- **Loopy Loop (A–B Loop)** — set loop start/end markers directly on the timeline with 1-click cycling (`A` → `A–B` → `Off`).
+- **Blacklist / Trashbin** — block individual tracks or artists with automatic skipping and a management popover.
+- **Bookmarks** — save favorite moments with exact timestamps and jump back in 1 click.
+- **Boost (Favorites)** — local priority list with optional auto-like in YouTube Music, random Boost launcher, and auto-mix.
+- **Volume Boost (100%–300%)** — Web Audio API `GainNode` amplifier with quick presets (`100%`, `125%`, `150%`, `200%`, `300%`) and a built-in soft Limiter to prevent clipping.
+
+### Credits & License
+
+- Original YouTube Music Desktop App: **[pear-devs/pear-desktop](https://github.com/pear-devs/pear-desktop)** (MIT License)
+- Original Retroblur Theme: **[Motschen/Retroblur](https://github.com/Motschen/Retroblur)**
+
+---
+
+<div align="center">
+
 # :pear: Pear Desktop
 
 [![GitHub release](https://img.shields.io/github/release/pear-devs/pear-desktop.svg?style=for-the-badge)](https://github.com/pear-devs/pear-desktop/releases/)
